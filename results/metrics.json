@@ -1,0 +1,20 @@
+{
+  "n_customers": 440832,
+  "churn_rate": 0.567,
+  "test_accuracy": 0.99,
+  "test_precision": 0.9992,
+  "test_recall": 0.9832,
+  "test_f1": 0.9911,
+  "test_roc_auc": 0.9998,
+  "cv_roc_auc_mean": 0.9998,
+  "depth3_tree_accuracy": 0.9215,
+  "logistic_regression_accuracy": 0.8934,
+  "top_features": {
+    "Support Calls": 0.308,
+    "Total Spend": 0.203,
+    "Age": 0.127,
+    "Payment Delay": 0.124,
+    "Contract Length_Monthly": 0.105,
+    "Last Interaction": 0.042
+  }
+}

@@ -1,7 +1,7 @@
-streamlit
-pandas
-scikit-learn
-matplotlib
-numpy
-shap
-joblib
+streamlit>=1.40
+pandas>=2.2
+scikit-learn==1.9.1
+matplotlib>=3.8
+numpy>=2.0
+shap>=0.46
+joblib>=1.4
